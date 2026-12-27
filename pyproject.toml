@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batch-throughput-sim"
+version = "0.1.0"
+description = "Zero-dependency Python discrete-event simulator for continuous-batching LLM serving: TTFT, TPOT, queue saturation, and tokens/sec under load."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "roaldaan" }]
+keywords = ["llm", "serving", "continuous-batching", "inference", "simulation"]
+
+[project.scripts]
+batch-throughput-sim = "batch_throughput_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,4 @@
+{"id": "a", "arrival": 0.0, "prompt_tokens": 100, "output_tokens": 3}
+{"id": "b", "arrival": 0.0, "prompt_tokens": 100, "output_tokens": 3}
+{"id": "c", "arrival": 0.4, "prompt_tokens": 40, "output_tokens": 4}
+{"id": "d", "arrival": 1.2, "prompt_tokens": 80, "output_tokens": 2}
